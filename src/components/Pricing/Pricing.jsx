@@ -130,7 +130,7 @@ const CurrencySwitcher = React.memo(() => {
   };
 
   return (
-    <div className="flex items-center gap-1 bg-surface/40 backdrop-blur-md p-1 rounded-sm border border-white/5" role="radiogroup" aria-label="Currency selection">
+    <div className="flex items-center gap-1 bg-surface/10 backdrop-blur-md p-1 rounded-sm border border-white/5" role="radiogroup" aria-label="Currency selection">
       {currencies.map((cur, idx) => (
         <button
           key={cur}
@@ -138,7 +138,7 @@ const CurrencySwitcher = React.memo(() => {
           onClick={() => pricingStore.setCurrency(cur)}
           onKeyDown={(e) => handleCurrencyKeyDown(e, idx)}
           tabIndex={currency === cur ? 0 : -1}
-          className={`px-4 py-2 rounded-sm text-sm font-bold transition-all duration-200 ease-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary ${currency === cur ? 'bg-primary/10 text-primary shadow-sm' : 'text-secondary hover:text-primary hover:bg-surface/50'}`}
+          className={`px-4 py-2 rounded-sm text-sm font-bold transition-all duration-200 ease-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary ${currency === cur ? 'bg-primary/10 text-primary shadow-sm' : 'text-secondary hover:text-primary hover:bg-surface/5'}`}
           role="radio"
           aria-checked={currency === cur}
         >

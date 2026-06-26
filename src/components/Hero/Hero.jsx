@@ -2,7 +2,7 @@ import { ArrowTrendingUp } from '../../assets/svgs'
 
 export default function Hero() {
   return (
-    <section className="relative pt-32 pb-24 md:pt-48 md:pb-32 overflow-hidden flex flex-col items-center justify-center min-h-[90vh]">
+    <section className="section flex flex-col items-center justify-center min-h-[90vh]">
       {/* Abstract Glowing Background */}
       <div className="absolute inset-0 z-0 flex items-center justify-center opacity-40 pointer-events-none">
         <div className="absolute w-[800px] h-[800px] bg-surface rounded-full mix-blend-screen filter blur-[120px] opacity-40 animate-float"></div>

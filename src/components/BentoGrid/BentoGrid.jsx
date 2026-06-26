@@ -70,7 +70,7 @@ export default function BentoGrid() {
               <article 
                 key={card.id}
                 onMouseEnter={() => setActiveCardId(card.id)} // Tracks context on desktop
-                className={`card flex flex-col p-8 group relative overflow-hidden ${card.colSpan} ${card.rowSpan} ${isActive ? 'border-primary/30 shadow-[0_8px_32px_0_rgba(255,200,1,0.05)]' : 'border-surface/20'}`}
+                className={`card flex flex-col p-8 group relative overflow-hidden ${card.colSpan} ${card.rowSpan} ${isActive ? 'bg-surface/20 border-primary/30 shadow-[0_8px_32px_0_rgba(255,200,1,0.05)]' : 'bg-surface/5 border-surface/20'}`}
               >
                 {/* Decorative glowing orb on active */}
                 <div className={`absolute -right-10 -top-10 w-40 h-40 bg-accent/5 rounded-full blur-3xl transition-opacity duration-400 ${isActive ? 'opacity-100' : 'opacity-0'}`}></div>

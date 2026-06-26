@@ -30,7 +30,7 @@ export default function Footer() {
           <div>
             <h4 className="tech-label text-secondary mb-6">Newsletter</h4>
             <div className="flex flex-col sm:flex-row gap-2">
-              <input type="email" placeholder="jane@framer.com" className="bg-surface/20 border border-surface/50 rounded-sm px-4 py-3 w-full text-sm text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary" aria-label="Email address" />
+              <input type="email" placeholder="hello@armory.dev" className="bg-surface/20 border border-surface/50 rounded-sm px-4 py-3 w-full text-sm text-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary" aria-label="Email address" />
               <button className="button-primary px-4 py-3 text-xs w-full sm:w-auto mt-2 sm:mt-0">Subscribe</button>
             </div>
           </div>

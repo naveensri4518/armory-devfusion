@@ -113,7 +113,7 @@
   }
   
   .card {
-    @apply bg-surface/30 backdrop-blur-md border border-primary/10 shadow-[0_8px_32px_0_rgba(0,0,0,0.3)] rounded-lg transition-all duration-400 ease-in-out hover:shadow-[0_8px_32px_0_rgba(255,200,1,0.1)] hover:-translate-y-1 hover:border-primary/30;
+    @apply bg-surface/5 backdrop-blur-md border border-primary/10 shadow-[0_8px_32px_0_rgba(0,0,0,0.3)] rounded-lg transition-all duration-400 ease-in-out hover:shadow-[0_8px_32px_0_rgba(255,200,1,0.1)] hover:-translate-y-1 hover:border-primary/30;
   }
   
   .heading {
